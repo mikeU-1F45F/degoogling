@@ -10,6 +10,7 @@ Prompted by [The Daily: AI, Gemini, and schools removing Google Search](https://
 - [docs/phone.md](docs/phone.md) — the mobile surface: app store, maps, keyboard, podcasts
 - [docs/accounts.md](docs/accounts.md) — account-level services: mail, drive, calendar, photos
 - [docs/home.md](docs/home.md) — the household surface: the genuinely hard part
+- [docs/know.md](docs/know.md) — Google behaviours and policy shifts worth knowing (not swaps — terrain)
 - [docs/news.md](docs/news.md) — running archive of linked stories
 
 ## Ground rules (why this journal reads the way it does)
