@@ -8,7 +8,7 @@ Gmail and Drive are fully migrated to Proton Mail and Proton Drive. Completed. T
 
 ## Docs / Sheets → LibreOffice
 
-Personal docs moved to LibreOffice on a Linux desktop. Work documents are employer Microsoft infrastructure — out of scope by definition.
+Personal docs moved to LibreOffice on a Linux desktop. Work documents are employer Microsoft infrastructure — out of scope by definition. Remaining: a small set of personal docs/sheets still to export; the mobile Sheets app is already off the phone.
 
 ## Meet → Signal
 
@@ -22,12 +22,17 @@ Default is DuckDuckGo's no-AI endpoint (noai.duckduckgo.com). Standing preferenc
 
 Planned: **Immich**, self-hosted, with mobile auto-upload on GrapheneOS. This is the largest remaining project — a genuine migration of family photo history, not an app swap.
 
-## Fi, Messages, Calendar, Keep, Tasks
+## Calendar / Tasks — parked
 
-- **Google Fi** — the hardest replacement; pricing is hard to match, and staying on Fi constrains other choices.
-- **Messages** — non-Google SMS apps block spam less well; constrained by Fi.
-- **Calendar / Tasks** — likely a joint migration to self-hosted Nextcloud Tasks or Vikunja. An earlier Proton Calendar trial was rejected on speed and integration grounds; re-evaluate only if materially improved.
-- **Keep** — used regularly by both of us. The gate for any replacement: more featureful AND easily synced. Privacy alone won't sell it, and that's the honest test.
+An earlier Proton Calendar trial was rejected on speed and integration grounds — and a re-try is now planned, but deliberately parked: Proton is mid-rewrite (a from-scratch Calendar was previewed in Nov 2026, general rollout aimed at early 2027). The overhauled app has **no tasks**, and task development only starts after the rewrite ships; CalDAV has no announced date. So both the app choice and the tight tasks-and-calendar pairing get re-decided in the post-overhaul landscape. Until then Google Tasks stays the working tool.
+
+Worth knowing if you try Proton Calendar: external interop is read-only ICS only. Share-by-link exists on paid plans, but a "full view" link contains the calendar's decryption key — treat it like a password — and updates can take hours to propagate. There is no API. Unofficial CalDAV bridges exist but reverse-engineer the encryption; that's a different risk appetite.
+
+## Fi, Messages, Voice
+
+- **Google Fi** — the hardest replacement; pricing is hard to match, and staying on Fi constrains other choices (including the Messages swap).
+- **Messages** — now live on Fossify Messages (see [phone.md](phone.md)); constrained by Fi either way.
+- **Voice** — the Google Voice number exists only so a Signal account does; no regular calls or texts run through it. Free, so it stays put for now.
 
 ## Contacts
 
