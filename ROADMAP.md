@@ -23,10 +23,11 @@ Statuses mirror the journal: Done · In progress (live testing) · Planned · Mi
 - Google Calculator → [Fossify Calculator](https://f-droid.org/packages/org.fossify.math/)
 - Google Clock → GrapheneOS's Clock
 - Google Camera's document scan + QR scan → [OSS-DocumentScanner](https://github.com/ossappscollective/OSS-DocumentScanner) and a privacy-friendly QR scanner (both via Obtainium)
+- Google Calendar → [Proton Calendar](https://proton.me/calendar) — entries and subscribed calendars migrated, zip backup taken to Proton Drive first, then the primary Google calendar deleted and the app removed from the phone (caveat: no CalDAV or API — external interop is read-only ICS only)
 
 ## In progress
 
-- Google Play Store → [Aurora Store](https://auroraoss.com/) — live testing; Play Store disabled (not uninstalled). Full uninstall is blocked until Tasks and Calendar are replaced (first-party Google apps won't launch without it)
+- Google Play Store → [Aurora Store](https://auroraoss.com/) — live testing; Play Store disabled (not uninstalled). Full uninstall is blocked until Tasks is replaced (first-party Google apps won't launch without it)
 - Google Maps → [Organic Maps](https://organicmaps.app/) — live testing; Maps disabled (not uninstalled); family location sharing is the open question
 - Google Messages → [Fossify Messages](https://f-droid.org/packages/org.fossify.messages/) — live testing; no RCS (chats degrade to plain SMS), no crowd-sourced spam filtering, but OS-level blocked numbers carry over
 - Google Phone (dialer) → GrapheneOS's built-in Phone — live testing; chosen for visual voicemail over third-party blocking; Google Phone disabled for rollback
@@ -36,7 +37,7 @@ Statuses mirror the journal: Done · In progress (live testing) · Planned · Mi
 
 - Google Photos → [Immich](https://immich.app/) (self-hosted; the household migration project)
 - Google Fi — the hardest one; pricing hard to match
-- Google Calendar / Tasks — parked until Proton's Calendar rewrite ships: a [Proton Calendar](https://proton.me/calendar) re-try is planned once the overhauled app lands (no tasks in it yet, and task development only starts after the rewrite ships), so the joint Calendar+Tasks decision waits for the post-overhaul landscape
+- Google Tasks — parked: [Proton Calendar](https://proton.me/calendar) has no integrated tasks (task development only starts after its v6 rewrite ships, rollout aimed early 2027), so the tasks-and-calendar pairing gets re-decided post-overhaul. Until then Google Tasks stays the working tool. (Calendar itself is done — moved to Proton in December 2026 without waiting for the rewrite.)
 - Google Home / Nest devices → [Home Assistant](https://www.home-assistant.io/) on the home server
 - Contacts sync → [DAVx5](https://www.davx5.com/) + a self-hosted [Nextcloud](https://nextcloud.com/) CardDAV host (sufficiency-first)
 - Firebase / Analytics / reCAPTCHA audit on my own websites → [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/)

@@ -22,9 +22,11 @@ Default is DuckDuckGo's no-AI endpoint (noai.duckduckgo.com). Standing preferenc
 
 Planned: **Immich**, self-hosted, with mobile auto-upload on GrapheneOS. This is the largest remaining project — a genuine migration of family photo history, not an app swap.
 
-## Calendar / Tasks — parked
+## Calendar → Proton (done) · Tasks — parked
 
-An earlier Proton Calendar trial was rejected on speed and integration grounds — and a re-try is now planned, but deliberately parked: Proton is mid-rewrite (a from-scratch Calendar was previewed in Nov 2026, general rollout aimed at early 2027). The overhauled app has **no tasks**, and task development only starts after the rewrite ships; CalDAV has no announced date. So both the app choice and the tight tasks-and-calendar pairing get re-decided in the post-overhaul landscape. Until then Google Tasks stays the working tool.
+Calendar is fully migrated to [Proton Calendar](https://proton.me/calendar): all entries and subscribed calendars moved, a zip backup taken to Proton Drive first, then the primary Google calendar deleted and the app removed from the phone. This went ahead of Proton's v6 rewrite (from-scratch Calendar previewed Nov 2026, general rollout aimed early 2027) — an earlier Proton trial had been rejected on speed and integration grounds, but the app matured enough to commit.
+
+Still parked: **tasks**. Proton Calendar has no integrated tasks, and task development only starts after the rewrite ships; until then Google Tasks stays the working tool, and the tight tasks-and-calendar pairing gets re-decided post-overhaul.
 
 Worth knowing if you try Proton Calendar: external interop is read-only ICS only. Share-by-link exists on paid plans, but a "full view" link contains the calendar's decryption key — treat it like a password — and updates can take hours to propagate. There is no API. Unofficial CalDAV bridges exist but reverse-engineer the encryption; that's a different risk appetite.
 
