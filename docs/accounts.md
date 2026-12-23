@@ -18,9 +18,9 @@ Signal video calls, with Jitsi as the rarely-needed fallback. Completed.
 
 Default is DuckDuckGo's no-AI endpoint (noai.duckduckgo.com). Standing preference: AI-free search results.
 
-## Photos → Immich (the big one)
+## Photos → Immich (almost there)
 
-Planned: **Immich**, self-hosted, with mobile auto-upload on GrapheneOS. This is the largest remaining project — a genuine migration of family photo history, not an app swap.
+**Immich**, self-hosted, with mobile auto-upload on GrapheneOS — the largest remaining project, a genuine migration of family photo history, not an app swap. The whole library has been imported from a Google Takeout (dates, GPS and albums verified), the Google Photos app is off the phone, and album sharing plus cross-user upload tested working. Holding before the final cutover pending more testing; the Google cloud library stays as a dormant copy until then.
 
 ## Calendar → Proton (done) · Tasks — parked
 
@@ -38,7 +38,7 @@ Worth knowing if you try Proton Calendar: external interop is read-only ICS only
 
 ## Contacts
 
-Proton has no CardDAV exposure, so most contacts sit in Proton with ~20 minimal ones living phone-local. Plan: DAVx5 as the Android sync client plus a self-hosted CardDAV host — Nextcloud, since the home server already runs it. The open decision: consolidate all contacts on the host, or keep Proton as source of truth.
+Proton has no CardDAV exposure, so most contacts sit in Proton with ~20 minimal ones living phone-local. Plan: DAVx5 as the Android sync client plus a self-hosted CardDAV host — Nextcloud, though it would be a new service to stand up. The open decision: consolidate all contacts on the host, or keep Proton as source of truth.
 
 ## My own websites
 

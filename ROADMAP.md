@@ -27,6 +27,7 @@ Statuses mirror the journal: Done · In progress (live testing) · Planned · Mi
 
 ## In progress
 
+- Google Photos → [Immich](https://immich.app/) (self-hosted) — almost there: full Takeout import verified, Photos app off the phone, album sharing and cross-user upload tested; holding before the final cutover
 - Google Play Store → [Aurora Store](https://auroraoss.com/) — live testing; Play Store disabled (not uninstalled). Full uninstall is blocked until Tasks is replaced (first-party Google apps won't launch without it)
 - Google Maps → [Organic Maps](https://organicmaps.app/) — live testing; Maps disabled (not uninstalled); family location sharing is the open question
 - Google Messages → [Fossify Messages](https://f-droid.org/packages/org.fossify.messages/) — live testing; no RCS (chats degrade to plain SMS), no crowd-sourced spam filtering, but OS-level blocked numbers carry over
@@ -35,10 +36,8 @@ Statuses mirror the journal: Done · In progress (live testing) · Planned · Mi
 
 ## Planned
 
-- Google Photos → [Immich](https://immich.app/) (self-hosted; the household migration project)
 - Google Fi — the hardest one; pricing hard to match
 - Google Tasks — parked: [Proton Calendar](https://proton.me/calendar) has no integrated tasks (task development only starts after its v6 rewrite ships, rollout aimed early 2027), so the tasks-and-calendar pairing gets re-decided post-overhaul. Until then Google Tasks stays the working tool. (Calendar itself is done — moved to Proton in December 2026 without waiting for the rewrite.)
-- Google Home / Nest devices → [Home Assistant](https://www.home-assistant.io/) on the home server
 - Contacts sync → [DAVx5](https://www.davx5.com/) + a self-hosted [Nextcloud](https://nextcloud.com/) CardDAV host (sufficiency-first)
 - Firebase / Analytics / reCAPTCHA audit on my own websites → [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/)
 - Residual Google account → drained, kept lean (Takeout first)
@@ -46,5 +45,6 @@ Statuses mirror the journal: Done · In progress (live testing) · Planned · Mi
 ## Middle ground
 
 - YouTube / YouTube Music — household pays for Premium and enjoys it; my mobile client is a third-party YouTube client; goal is leaning harder on self-hosted [Jellyfin](https://jellyfin.org/) without yanking YouTube from the family
+- Google Home / Nest thermostat — Home Assistant evaluated and dropped after surveying the device fleet; the thermostat stays on Google for now, and future smart devices will be chosen for local control
 - Google Keep — shared with the household; app already uninstalled, interim is the web app in a browser; a real replacement must be *more* featureful and easily synced or the household won't convert
 - Google Voice — the number exists only so a [Signal](https://signal.org/) account does; free, so it stays put for now

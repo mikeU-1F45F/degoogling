@@ -2,9 +2,9 @@
 
 The genuinely hard part of de-Googling isn't apps — it's everything the family shares. The rule: nobody is being forced along, so every plan here has to work alongside household members who stay on Google.
 
-## Google Home / Nest → Home Assistant
+## Google Home / Nest — Home Assistant evaluated, not adopted
 
-Confirmed target: **Home Assistant** on the existing home server — the landing spot was chosen sufficiency-first, because the infrastructure already exists. First steps: identify the thermostat model and check its integration support, preferring integrations that don't route control through Google's cloud. Doorbell and cameras are already Wyze — out of scope.
+The plan was to take the Nest thermostat off Google's app by running Home Assistant on the existing home server. A device-by-device survey of the house's smart devices changed the verdict: only the thermostat and the mini-split air conditioner had clean integrations. The appliances would need a paid vendor-API subscription, the cameras work only through flaky community bridges, and the devices sit on an isolated guest network the server can't reach for local control. Home Assistant is not in the cards for this house. The lesson carried forward: select future smart devices for local control and first-class Home Assistant support, not for the vendor's app.
 
 ## YouTube / YouTube Music — deliberate middle ground
 
