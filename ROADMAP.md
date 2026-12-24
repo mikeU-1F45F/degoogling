@@ -23,22 +23,21 @@ Statuses mirror the journal: Done · In progress (live testing) · Planned · Mi
 - Google Calculator → [Fossify Calculator](https://f-droid.org/packages/org.fossify.math/)
 - Google Clock → GrapheneOS's Clock
 - Google Camera's document scan + QR scan → [OSS-DocumentScanner](https://github.com/ossappscollective/OSS-DocumentScanner) and a privacy-friendly QR scanner (both via Obtainium)
-- Google Calendar → [Proton Calendar](https://proton.me/calendar) — entries and subscribed calendars migrated, zip backup taken to Proton Drive first, then the primary Google calendar deleted and the app removed from the phone (caveat: no CalDAV or API — external interop is read-only ICS only)
+- Google Calendar → [Proton Calendar](https://proton.me/calendar) — entries and subscribed calendars migrated, zip backup taken to Proton Drive first, then the primary Google calendar deleted and the app removed from the phone; feature complete with a read-only ICS feed keeping my assistant in sync (caveat: no CalDAV or API — external interop is read-only ICS only)
+- Google Messages → [Fossify Messages](https://f-droid.org/packages/org.fossify.messages/) — no RCS (chats degrade to plain SMS), no crowd-sourced spam filtering, but OS-level blocked numbers carry over
+- Google Phone (dialer) → GrapheneOS's built-in Phone — chosen for visual voicemail over third-party dialers; no crowd-sourced spam corpus, manual blocking only
 
 ## In progress
 
 - Google Photos → [Immich](https://immich.app/) (self-hosted) — almost there: full Takeout import verified, Photos app off the phone, album sharing and cross-user upload tested; holding before the final cutover
 - Google Play Store → [Aurora Store](https://auroraoss.com/) — live testing; Play Store disabled (not uninstalled). Full uninstall is blocked until Tasks is replaced (first-party Google apps won't launch without it)
-- Google Maps → [Organic Maps](https://organicmaps.app/) — live testing; Maps disabled (not uninstalled); family location sharing is the open question
-- Google Messages → [Fossify Messages](https://f-droid.org/packages/org.fossify.messages/) — live testing; no RCS (chats degrade to plain SMS), no crowd-sourced spam filtering, but OS-level blocked numbers carry over
-- Google Phone (dialer) → GrapheneOS's built-in Phone — live testing; chosen for visual voicemail over third-party blocking; Google Phone disabled for rollback
+- Google Maps → [OsmAnd](https://osmand.net/) — live testing; Maps disabled (not uninstalled); Organic Maps was tried first and rejected; family location sharing is the open question
 - Google Play Services — still enabled by choice; permissions gradually tightened toward disable, though full disable is doubted (banking/ride apps likely keep it load-bearing)
 
 ## Planned
 
 - Google Fi — the hardest one; pricing hard to match
 - Google Tasks — parked: [Proton Calendar](https://proton.me/calendar) has no integrated tasks (task development only starts after its v6 rewrite ships, rollout aimed early 2027), so the tasks-and-calendar pairing gets re-decided post-overhaul. Until then Google Tasks stays the working tool. (Calendar itself is done — moved to Proton in December 2026 without waiting for the rewrite.)
-- Contacts sync → [DAVx5](https://www.davx5.com/) + a self-hosted [Nextcloud](https://nextcloud.com/) CardDAV host (sufficiency-first)
 - Firebase / Analytics / reCAPTCHA audit on my own websites → [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/)
 - Residual Google account → drained, kept lean (Takeout first)
 

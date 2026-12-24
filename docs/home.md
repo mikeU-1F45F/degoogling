@@ -10,11 +10,11 @@ The plan was to take the Nest thermostat off Google's app by running Home Assist
 
 The household pays for Premium and enjoys it; the journal's author watches via a third-party YouTube client on the phone, which Google periodically complains about — confirmation it's working. Podcasts already moved to AntennaPod (see [phone.md](phone.md)). The direction: lean harder on self-hosted Jellyfin for library content, without yanking YouTube from the family. Not every Google surface needs a hard cut; some need a managed shrink.
 
-## Google Keep — shared notes, interim in place
+## Google Keep — shared notes, still in use
 
 Keep is used regularly by both of us (and sometimes the kids), so it's a household problem, not a personal one. The gate for any replacement is steep: it must be *more* featureful than Keep AND sync effortlessly — privacy alone won't sell it.
 
-Interim already in place: the Keep app is uninstalled from the phone, and shared notes are accessed via the keep.google.com web app in the browser — which works fine and removes the app dependency. Candidate shapes when a real plan is made: a self-hosted shared-projects tool, OneNote, Todoist, or self-hosted notes/deck apps (the weakest on real-time collaborative editing).
+A web-app interim was tried and rolled back: accessing shared notes through the browser worked, but the mobile web version lacks drag-and-drop reordering inside a list — too limited for real use, so the app is back on the phone. Expect Keep to stay part of the minimal Google surface kept for the household. Candidate shapes when a real plan is made: a self-hosted shared-projects tool, OneNote, Todoist, or self-hosted notes/deck apps (the weakest on real-time collaborative editing).
 
 ## One open question, resolved
 

@@ -12,15 +12,15 @@ One discovered dependency: first-party Google apps (Tasks, Calendar, and almost 
 
 ## Maps
 
-Live-testing **Organic Maps** with Google Maps disabled. Offline OSM navigation works well so far; the unresolved question is family location sharing — none of the OSM options (Organic Maps, OsmAnd) do live continuous sharing natively. Realistic route is a dedicated companion layer the family would need to tolerate: OwnTracks, Traccar, or Dawarich, all self-hosted. The decision rests on whether that second app is acceptable to the household, not on map quality.
+Live-testing **OsmAnd** with Google Maps disabled. **Organic Maps** was tried first and rejected (Dec 2026). Offline OSM navigation works; the unresolved question is family location sharing — none of the OSM options (Organic Maps, OsmAnd) do live continuous sharing natively. Realistic route is a dedicated companion layer the family would need to tolerate: OwnTracks, Traccar, or Dawarich, all self-hosted. The decision rests on whether that second app is acceptable to the household, not on map quality.
 
 ## SMS
 
-Live-testing **Fossify Messages**; GrapheneOS's stock Messaging was tried first and superseded within hours — Fossify is simply nicer. Known losses, accepted: no RCS (Google's implementation is a walled garden, so chats with Android contacts degrade to plain SMS) and no crowd-sourced spam filtering. In practice spam still shows filtered, and previously blocked numbers carried over — blocks live in Android's system blocklist, not inside any messaging app. Google Messages disabled, not uninstalled.
+**Fossify Messages** replaced Google Messages (Dec 2026). Completed — GrapheneOS's stock Messaging was tried first and superseded within hours; Fossify is simply nicer. Known losses, accepted: no RCS (Google's implementation is a walled garden, so chats with Android contacts degrade to plain SMS) and no crowd-sourced spam filtering. In practice spam still shows filtered, and previously blocked numbers carried over — blocks live in Android's system blocklist, not inside any messaging app.
 
 ## Dialer and voicemail
 
-A one-week trial sequence: **Fossify Phone** first (manual number blocking works well), then superseded by **GrapheneOS's own Phone** after a real-world snag — a voicemail arrived and Fossify had no way to retrieve it. Visual voicemail is a carrier-proprietary protocol that Google's dialer implements and most open-source dialers don't; GrapheneOS's dialer has a VVM tab that worked with the carrier. Priority call: easy voicemail retrieval outranks spam blocking. Accepted loss: no crowd-sourced spam corpus or keyword blocking — manual blocking only. Google Phone disabled, not uninstalled.
+**GrapheneOS's Phone** replaced Google Phone (Dec 2026). The trial ran as a sequence: **Fossify Phone** first (manual number blocking works well), then superseded by GrapheneOS's own Phone after a real-world snag — a voicemail arrived and Fossify had no way to retrieve it. Visual voicemail is a carrier-proprietary protocol that Google's dialer implements and most open-source dialers don't; GrapheneOS's dialer has a VVM tab that worked with the carrier. Priority call: easy voicemail retrieval outranks spam blocking. Accepted loss: no crowd-sourced spam corpus or keyword blocking — manual blocking only.
 
 ## Keyboard
 
