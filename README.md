@@ -1,22 +1,24 @@
 # degoogling — a personal de-Google journal
 
-I'm methodically dropping Google from my life. This is not a curated list of alternatives — it's a working journal of what I actually tested, what broke, and what stuck, on a GrapheneOS phone and a self-hosted home server.
+I'm slowly taking Google out of my life, and writing down what actually happened.
 
-Prompted by [The Daily: AI, Gemini, and schools removing Google Search](https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html) (30 Nov 2026).
+This is not a list of alternatives. It is a working journal: what I tested, what broke, and what stayed — on a GrapheneOS phone and a self-hosted home server.
+
+It started after [The Daily: AI, Gemini, and schools removing Google Search](https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html) (30 Nov 2026).
 
 ## Where to start
 
-- [ROADMAP.md](ROADMAP.md) — every swap, one line each: done, in progress, planned
-- [docs/phone.md](docs/phone.md) — the mobile surface: app store, maps, keyboard, podcasts
-- [docs/accounts.md](docs/accounts.md) — account-level services: mail, drive, calendar, photos
-- [docs/home.md](docs/home.md) — the household surface: the genuinely hard part
-- [docs/know.md](docs/know.md) — Google behaviours and policy shifts worth knowing (not swaps — terrain)
-- [docs/news.md](docs/news.md) — running archive of linked stories
+- [ROADMAP.md](ROADMAP.md) — every swap on one page: done, in progress, planned
+- [docs/phone.md](docs/phone.md) — the phone: app store, maps, keyboard, podcasts
+- [docs/accounts.md](docs/accounts.md) — mail, drive, calendar, photos
+- [docs/home.md](docs/home.md) — the household side, where it gets hard
+- [docs/know.md](docs/know.md) — Google policy shifts worth knowing
+- [docs/news.md](docs/news.md) — linked stories
 
-## Ground rules (why this journal reads the way it does)
+## Ground rules
 
-- **Feature-set match over privacy purity** — the winner is whichever option matches the features I actually use, not the most private option in the abstract.
-- **Sufficiency-first** — the simplest adequate or already-hosted solution before new infrastructure.
-- **The family is not being forced along** — every replacement has to work alongside household members who stay on Google. That constraint shapes half the roadmap.
+- **Feature match over purity** — the winner is the option that matches the features I actually use.
+- **Sufficiency first** — the simplest adequate or already-running option comes before new infrastructure.
+- **The family is not being forced along** — family members stay on Google, so every swap has to work alongside them.
 
-A few personal details are generalised for privacy; the private tracker this journal is generated from is the source of truth.
+A few personal details are generalised for privacy. The private tracker is the source of truth.
