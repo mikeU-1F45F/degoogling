@@ -26,12 +26,12 @@ Statuses: Done · In progress (live testing) · Planned · Middle ground (househ
 - Google Calendar → [Proton Calendar](https://proton.me/calendar) — migrated, backup taken, primary calendar deleted and app removed; read-only ICS keeps my assistant in sync
 - Google Messages → [Fossify Messages](https://www.fossify.org/apps/messages/) — no RCS; OS-level blocked numbers carry over
 - Google Phone (dialer) → [GrapheneOS's Phone](https://grapheneos.org/) — chosen for visual voicemail
+- Google Maps → [OsmAnd](https://osmand.net/) — daily driver; Organic Maps tried first and rejected; Google Maps stays installed but disabled for family location sharing
 
 ## In progress
 
 - Google Photos → Immich (self-hosted) — Takeout import verified, Photos app off the phone, sharing tested; holding before final cutover
 - Google Play Store → Aurora Store — live testing; Play Store disabled; full uninstall waits on Tasks
-- Google Maps → OsmAnd — live testing; Organic Maps tried first and rejected; family location sharing still open
 - Google Play Services — enabled by choice; permissions tightened slowly (banking and ride apps likely keep it in use)
 
 ## Planned

@@ -12,7 +12,11 @@ One dependency found: first-party Google apps (Tasks, Calendar, almost certainly
 
 ## Maps
 
-Live-testing **OsmAnd** with Google Maps disabled; Organic Maps was tried first and rejected. Offline OSM navigation works. Family location sharing is the open question — neither OSM app shares location continuously. The likely route is a companion layer the family would have to accept: OwnTracks, Traccar or Dawarich, all self-hosted.
+[OsmAnd](https://osmand.net/) replaced Google Maps (Dec 2026) and is the daily driver for getting around; Organic Maps was tried first and rejected. Google Maps stays installed but disabled: the family uses it, and a second location-sharing app was ruled out, so family location sharing stays there.
+
+Accepted losses: live traffic and traffic-aware routing, in-app family location sharing.
+
+Kept vs Organic Maps: turn-by-turn with road names, lane identifiers, terrain and plugins, better search. New vs both Google Maps and Organic Maps: pedestrian crossing notifications, more accurate speed identification, travel guides, offline support, local private backup of data.
 
 ## SMS
 
