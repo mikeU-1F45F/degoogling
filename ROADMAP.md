@@ -27,6 +27,7 @@ Statuses: Done · In progress (live testing) · Planned · Middle ground (househ
 - Google Messages → [Fossify Messages](https://www.fossify.org/apps/messages/) — no RCS; OS-level blocked numbers carry over
 - Google Phone (dialer) → [GrapheneOS's Phone](https://grapheneos.org/) — chosen for visual voicemail
 - Google Maps → [OsmAnd](https://osmand.net/) — daily driver; Organic Maps tried first and rejected; Google Maps stays installed but disabled for family location sharing
+- Google Gemini / Google AI hosting → [OpenRouter](https://openrouter.ai/) with zero-retention providers, plus a self-hosted agent — never really used Gemini or Google hosting; listed so the AI slot is visibly covered
 
 ## In progress
 

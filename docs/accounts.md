@@ -18,6 +18,10 @@ Personal docs moved to [LibreOffice](https://www.libreoffice.org/) on a Linux de
 
 Default is [DuckDuckGo's no-AI endpoint](https://noai.duckduckgo.com/). AI-free search results, by preference.
 
+## AI → OpenRouter
+
+Never really used Gemini or Google's AI hosting, so there was nothing to migrate — listed so the AI slot is visibly covered. The AI work runs through [OpenRouter](https://openrouter.ai/), pinned to zero-retention model providers, with a self-hosted agent ([Hermes](https://hermes-agent.nousresearch.com/docs)) as the assistant. The closest comparison for the agent is a vendor assistant (Copilot, Claude, Grok), not Gemini the model; this is a de-Googling note, not a like-for-like swap.
+
 ## Photos → Immich (almost there)
 
 Immich, self-hosted, with mobile auto-upload on GrapheneOS — the largest project, a real library migration. The library imported from a Google Takeout (dates, GPS, albums verified), the Photos app is off the phone, and album sharing plus cross-user upload tested working. Holding before final cutover; the Google cloud library stays as a dormant copy.
