@@ -22,11 +22,11 @@ Default is [DuckDuckGo's no-AI endpoint](https://noai.duckduckgo.com/). AI-free 
 
 Immich, self-hosted, with mobile auto-upload on GrapheneOS — the largest project, a real library migration. The library imported from a Google Takeout (dates, GPS, albums verified), the Photos app is off the phone, and album sharing plus cross-user upload tested working. Holding before final cutover; the Google cloud library stays as a dormant copy.
 
-## Calendar → Proton (done) · Tasks — parked
+## Calendar → Proton (done) · Tasks — in progress
 
 Calendar is fully migrated to [Proton Calendar](https://proton.me/calendar): entries and subscribed calendars moved, a zip backup taken to Proton Drive first, then the primary Google calendar deleted and the app removed from the phone. Feature complete: a read-only ICS feed keeps my assistant in sync (polled hourly), and single-event .ics files handle additions.
 
-Still parked: tasks. Proton Calendar has no integrated tasks, and task work starts only after its v6 rewrite ships; Google Tasks stays the working tool until then.
+Tasks took a different route. Proton Calendar still has no integrated tasks, so this one is assembled rather than bought: the task list lives in [Obsidian](https://obsidian.md) as plain markdown notes, and scheduled due-date reminders go out through [ntfy](https://github.com/binwiederhier/ntfy) — open-source push notifications, phone app from F-Droid, no Google services. It runs in parallel with Google Tasks for now; the Google side goes once a couple of weeks side by side proves it out. No single product to link for this one — that is the honest state of tasks in early 2027.
 
 Worth knowing if you try Proton Calendar: external interop is read-only ICS. Share-by-link exists on paid plans, but a "full view" link contains the calendar's decryption key — treat it like a password — and updates can take hours. No API.
 

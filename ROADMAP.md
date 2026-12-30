@@ -31,13 +31,13 @@ Statuses: Done · In progress (live testing) · Planned · Middle ground (househ
 ## In progress
 
 - Google Photos → Immich (self-hosted) — Takeout import verified, Photos app off the phone, sharing tested; holding before final cutover
+- Google Tasks → vault tasks: [Obsidian](https://obsidian.md) notes with scheduled [ntfy](https://github.com/binwiederhier/ntfy) alerts — running in parallel beside Google Tasks; cutover pending
 - Google Play Store → Aurora Store — live testing; Play Store disabled; full uninstall waits on Tasks
 - Google Play Services — enabled by choice; permissions tightened slowly (banking and ride apps likely keep it in use)
 
 ## Planned
 
 - Google Fi — the hardest one; pricing is hard to match
-- Google Tasks — parked: Proton Calendar has no tasks (task work starts after its v6 rewrite, early 2027); Google Tasks stays the working tool
 - Firebase / Analytics / reCAPTCHA audit on my own sites → Cloudflare Turnstile
 - Residual Google account — drained, kept lean
 
